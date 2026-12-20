@@ -1,0 +1,2 @@
+# Pet Rock — Episode 002
+Source Three.js kit Ricks Clips Style. `voice.wav` is original VO; `mix.wav` includes original procedural score/SFX. Run `python3 score.py` to rebuild audio. On Windows run RENDER.bat; it installs Playwright, renders 1358 frames at 1080x1920/30fps, then encodes PetRock.mp4. Whisper word timestamps are in words.json; captions.ass is generated from them. Full MP4 is intentionally not included.

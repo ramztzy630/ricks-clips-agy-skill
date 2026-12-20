@@ -1,0 +1,1 @@
+export const EP3_CAST=[{outfit:'suit',top:'#267e76',hair:'#835332',glasses:'round'}, {top:'#b44c37',hair:'#523145'}, {outfit:'suit',top:'#273f6b',hair:'#54352e'}, {outfit:'suit',top:'#654276',hair:'#753637',glasses:'round'}, {top:'#d78a31',hair:'#4a2f32'}];
